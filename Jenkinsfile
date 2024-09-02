@@ -27,7 +27,7 @@ pipeline {
            }
     stage("Sonarqube Analysis"){
              steps {
-              withSonarQubeEnv('Sonar-Token') {
+              withSonarQubeEnv('sonar-server') {
                 sh "mvn sonar:sonar" 
                  }
               }  
