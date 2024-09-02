@@ -25,6 +25,13 @@ pipeline {
                 sh "mvn test"
               }  
            }
+    stage("Sonarqube Analysis"){
+             steps {
+              withSonarQubeEnv('Sonar-Token') {
+                sh "mvn sonar:sonar" 
+                 }
+              }  
+           }
         }
     }
 
