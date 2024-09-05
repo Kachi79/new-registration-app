@@ -33,6 +33,6 @@
 
    <h1> Thank You </h1>
    <br>
-   <h1> Happy Learning kosi, kamsi and kaira. </h1>
+   <h1> Happy Learning kosi, kamsi and kaira and mummy. </h1>
 
 </form>
